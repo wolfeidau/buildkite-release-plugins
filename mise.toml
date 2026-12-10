@@ -3,7 +3,7 @@ experimental = true
 lockfile = true
 
 [tools]
-lefthook = "2.3.1"
+lefthook = "2.3.2"
 shellcheck = "0.12.0"
 
 [tasks."check:lint"]
