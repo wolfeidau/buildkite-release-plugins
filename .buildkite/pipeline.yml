@@ -5,9 +5,9 @@ steps:
       - label: ":shell: shellcheck"
         command: mise run check:lint
         plugins:
-          - mise#v1.2.1: ~
+          - mise#v1.3.0: ~
 
       - label: ":test_tube: test"
         command: mise run test
         plugins:
-          - mise#v1.2.1: ~
+          - mise#v1.3.0: ~
